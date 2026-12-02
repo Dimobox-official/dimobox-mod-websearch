@@ -1,0 +1,9 @@
+{
+  "name": "WebSearch",
+  "version": "1.0.0",
+  "description": "Команда /web запрос: мгновенный ответ DuckDuckGo и ссылка",
+  "author": "Dimobox",
+  "source": "https://github.com/Dimobox-official/dimobox-mod-websearch",
+  "license": "MIT",
+  "entrypoint": "src/WebSearch.psm1"
+}
